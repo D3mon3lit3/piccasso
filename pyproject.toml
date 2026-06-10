@@ -1,0 +1,16 @@
+[project]
+name = "piccasso"
+version = "0.1.0"
+description = "Piccasso: Simplified global image generation service/module for D3MON/Cadence using Grok Imagine or OpenAI. Headless, agent-friendly with worthless flag and janitor."
+authors = [{name = "D3MON"}]
+license = {text = "MIT"}
+dependencies = ["openai>=1.0.0", "requests"]
+readme = "README.md"
+requires-python = ">=3.8"
+
+[project.scripts]
+piccasso = "piccasso.cli:main"
+piccasso-janitor = "piccasso.janitor:main"
+
+[tool.setuptools.packages.find]
+where = ["."]
